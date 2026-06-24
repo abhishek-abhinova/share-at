@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+:root{
+  --primary: #16A34A;
+  --secondary: #14532D;
+  --accent: #22C55E;
+}
+
+.text-secondary{ color: var(--secondary); }
